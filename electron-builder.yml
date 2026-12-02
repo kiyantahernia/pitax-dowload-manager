@@ -1,0 +1,34 @@
+appId: com.pitaxdm.downloadmanager
+productName: PitaXDM
+copyright: Copyright © 2026 PitaXDM
+
+directories:
+  buildResources: build
+  output: dist
+
+files:
+  - "!**/.vscode/*"
+  - "!src/*"
+  - "!electron.vite.config.*"
+  - "!{.eslintignore,.eslintrc.cjs,.prettierignore,.prettierrc.yaml,dev-app-update.yml,CHANGELOG.md,README.md}"
+  - "!{tsconfig.json,tsconfig.node.json,tsconfig.web.json}"
+  - "!{tailwind.config.js,postcss.config.js}"
+
+win:
+  executableName: PitaXDM
+  signExecutable: false
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: dir
+      arch:
+        - x64
+  icon: build/icon.ico
+
+nsis:
+  shortcutName: PitaXDM
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  artifactName: PitaXDM-Setup-${version}.${ext}
+  uninstallDisplayName: PitaXDM
