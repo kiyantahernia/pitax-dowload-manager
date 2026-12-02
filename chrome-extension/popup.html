@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PitaXDM</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup">
+    <div class="brand">
+      <img src="icons/icon48.png" alt="PitaXDM" class="logo" width="22" height="22" />
+      <span class="name">PitaXDM</span>
+    </div>
+
+    <div id="state-checking" class="status-text">Checking...</div>
+
+    <div id="state-offline" class="offline-box hidden">
+      <span class="dot offline"></span>
+      <span>App is not running</span>
+    </div>
+
+    <div id="state-online" class="online-box hidden">
+      <button id="toggle-btn" type="button" class="toggle-btn enabled">
+        <span id="toggle-dot" class="dot online"></span>
+        <span id="toggle-label">Enabled — Click to Disable</span>
+      </button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
